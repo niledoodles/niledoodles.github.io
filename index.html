@@ -235,5 +235,18 @@
   </div>
 </footer>
 
+
+<script data-goatcounter="https://niledoodles.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.querySelectorAll('a[href*="amazon.com/dp/"]').forEach(function(a){
+  a.addEventListener('click', function(){
+    var m = a.href.match(/dp\/([A-Z0-9]{6,})/);
+    var id = m ? m[1] : 'unknown';
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({path: 'amazon-' + id, title: 'Amazon click ' + id, event: true});
+    }
+  });
+});
+</script>
 </body>
 </html>
